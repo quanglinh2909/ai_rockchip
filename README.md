@@ -1,5 +1,7 @@
 # Multi-RTSP Rockchip Sample
 
+# Link model: https://drive.google.com/file/d/1N_WvsoeOh9nuYe02EJB8jfbHDXPoLLpf/view?usp=drive_link
+
 This repo now includes a C producer / consumer sample that:
 
 - reads many RTSP camera entries from `cameras.json`
